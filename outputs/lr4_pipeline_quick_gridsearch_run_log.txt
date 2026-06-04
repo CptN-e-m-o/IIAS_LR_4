@@ -1,0 +1,20 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+QUICK mode: 1200 rows
+Split sizes: train=840, val=180, test=180
+Fitting 1 folds for each of 4 candidates, totalling 4 fits
+Best params: {'classifier__alpha': 1e-05, 'preprocessor__text__max_features': 3000, 'preprocessor__text__min_df': 3}
+Best validation macro-F1 from GridSearchCV: 0.2958
+Validation metrics: {'split': 'validation', 'accuracy': 0.3, 'macro_f1': 0.2958, 'weighted_f1': 0.2958}
+Test metrics: {'split': 'test', 'accuracy': 0.2944, 'macro_f1': 0.2924, 'weighted_f1': 0.2924}
+Saved metrics to /mnt/data/lr4_outputs/lr4_metrics.json

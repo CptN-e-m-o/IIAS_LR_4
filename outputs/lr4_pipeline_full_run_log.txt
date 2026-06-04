@@ -1,0 +1,6 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:733: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+Split sizes: train=20010, val=4288, test=4289
+Validation metrics: {'split': 'validation', 'accuracy': 0.4009, 'macro_f1': 0.3751, 'weighted_f1': 0.4059}
+Test metrics: {'split': 'test', 'accuracy': 0.4118, 'macro_f1': 0.3888, 'weighted_f1': 0.4156}
+Saved metrics to /mnt/data/lr4_outputs_full/lr4_metrics.json
